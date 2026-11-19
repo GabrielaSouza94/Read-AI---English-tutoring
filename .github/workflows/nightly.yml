@@ -1,0 +1,33 @@
+# Nightly live scoring check (T3.1): fixture audio through staging's real Deepgram and Azure.
+# Needs APP_ORIGIN (the staging origin) as a variable or secret on the "staging" GitHub environment.
+name: Nightly
+
+on:
+  schedule:
+    - cron: "15 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  live-check:
+    name: Live scoring check on staging
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Live check
+        env:
+          APP_ORIGIN: ${{ vars.APP_ORIGIN || secrets.APP_ORIGIN }}
+        run: |
+          if [ -z "$APP_ORIGIN" ]; then
+            echo "::warning::Set APP_ORIGIN (variable or secret) on the staging environment to run the live check."
+            exit 0
+          fi
+          npm run live:check

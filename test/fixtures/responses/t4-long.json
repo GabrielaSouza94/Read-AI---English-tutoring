@@ -1,0 +1,4419 @@
+{
+  "fixtureId": "t4-long",
+  "savedAt": "2026-11-18T22:08:07.232Z",
+  "deepgramUrl": "https://api.deepgram.com/v1/listen?model=nova-3&language=en-US&smart_format=true&mip_opt_out=true",
+  "deepgram": {
+    "metadata": {
+      "transaction_key": "deprecated",
+      "request_id": "01a1f0b3-d865-771a-818d-840f5e0c97fc",
+      "sha256": "3844c59bfa99b866002db4cf37cc774c777d75c7c7525db2d7c3c4f9a107b33e",
+      "created": "2026-11-18T22:08:00.904Z",
+      "duration": 61.039062,
+      "channels": 1,
+      "models": ["24deafc2-0f98-4cbe-96bc-82fa678de7ae"],
+      "model_info": {
+        "24deafc2-0f98-4cbe-96bc-82fa678de7ae": {
+          "name": "general-nova-3",
+          "version": "2026-11-13.34821",
+          "arch": "nova-3"
+        }
+      }
+    },
+    "results": {
+      "channels": [
+        {
+          "alternatives": [
+            {
+              "transcript": "For centuries, mapmakers have faced an unavoidable problem, representing a curved planet on a flat surface. Every projection distorts something, whether it is the size of continents, the shape of coastlines, or the distances between cities. The familiar Mercator map, originally designed for navigation, preserves angles but dramatically exaggerates regions near the poles. Consequently, Greenland appears comparable to Africa, although Africa is many times larger. Alternative projections attempt to balance these compromises, sacrificing accuracy in a single dimension to improve another. Choosing a map, therefore, is never entirely neutral. It subtly shapes how we perceive the world's geography. Thoughtful readers should ask not only what a map shows, but also what it inevitably leaves out.",
+              "confidence": 1,
+              "words": [
+                {
+                  "word": "for",
+                  "start": 0.16,
+                  "end": 0.48,
+                  "confidence": 1,
+                  "punctuated_word": "For"
+                },
+                {
+                  "word": "centuries",
+                  "start": 0.48,
+                  "end": 1.3599999,
+                  "confidence": 0.99902344,
+                  "punctuated_word": "centuries,"
+                },
+                {
+                  "word": "mapmakers",
+                  "start": 1.68,
+                  "end": 2.32,
+                  "confidence": 0.8496094,
+                  "punctuated_word": "mapmakers"
+                },
+                {
+                  "word": "have",
+                  "start": 2.32,
+                  "end": 2.72,
+                  "confidence": 1,
+                  "punctuated_word": "have"
+                },
+                {
+                  "word": "faced",
+                  "start": 2.72,
+                  "end": 3.12,
+                  "confidence": 1,
+                  "punctuated_word": "faced"
+                },
+                {
+                  "word": "an",
+                  "start": 3.12,
+                  "end": 3.4399998,
+                  "confidence": 1,
+                  "punctuated_word": "an"
+                },
+                {
+                  "word": "unavoidable",
+                  "start": 3.4399998,
+                  "end": 4.3199997,
+                  "confidence": 1,
+                  "punctuated_word": "unavoidable"
+                },
+                {
+                  "word": "problem",
+                  "start": 4.3199997,
+                  "end": 5.12,
+                  "confidence": 0.81030273,
+                  "punctuated_word": "problem,"
+                },
+                {
+                  "word": "representing",
+                  "start": 5.44,
+                  "end": 6.08,
+                  "confidence": 1,
+                  "punctuated_word": "representing"
+                },
+                {
+                  "word": "a",
+                  "start": 6.08,
+                  "end": 6.3999996,
+                  "confidence": 1,
+                  "punctuated_word": "a"
+                },
+                {
+                  "word": "curved",
+                  "start": 6.3999996,
+                  "end": 6.7999997,
+                  "confidence": 1,
+                  "punctuated_word": "curved"
+                },
+                {
+                  "word": "planet",
+                  "start": 6.7999997,
+                  "end": 7.2799997,
+                  "confidence": 1,
+                  "punctuated_word": "planet"
+                },
+                {
+                  "word": "on",
+                  "start": 7.2799997,
+                  "end": 7.6,
+                  "confidence": 1,
+                  "punctuated_word": "on"
+                },
+                {
+                  "word": "a",
+                  "start": 7.6,
+                  "end": 7.7599998,
+                  "confidence": 1,
+                  "punctuated_word": "a"
+                },
+                {
+                  "word": "flat",
+                  "start": 7.7599998,
+                  "end": 8.24,
+                  "confidence": 1,
+                  "punctuated_word": "flat"
+                },
+                {
+                  "word": "surface",
+                  "start": 8.24,
+                  "end": 8.959999,
+                  "confidence": 1,
+                  "punctuated_word": "surface."
+                },
+                {
+                  "word": "every",
+                  "start": 9.44,
+                  "end": 9.76,
+                  "confidence": 1,
+                  "punctuated_word": "Every"
+                },
+                {
+                  "word": "projection",
+                  "start": 9.76,
+                  "end": 10.32,
+                  "confidence": 1,
+                  "punctuated_word": "projection"
+                },
+                {
+                  "word": "distorts",
+                  "start": 10.32,
+                  "end": 10.96,
+                  "confidence": 0.9880371,
+                  "punctuated_word": "distorts"
+                },
+                {
+                  "word": "something",
+                  "start": 10.96,
+                  "end": 11.679999,
+                  "confidence": 0.9794922,
+                  "punctuated_word": "something,"
+                },
+                {
+                  "word": "whether",
+                  "start": 11.84,
+                  "end": 12.08,
+                  "confidence": 1,
+                  "punctuated_word": "whether"
+                },
+                {
+                  "word": "it",
+                  "start": 12.08,
+                  "end": 12.24,
+                  "confidence": 1,
+                  "punctuated_word": "it"
+                },
+                {
+                  "word": "is",
+                  "start": 12.24,
+                  "end": 12.4,
+                  "confidence": 1,
+                  "punctuated_word": "is"
+                },
+                {
+                  "word": "the",
+                  "start": 12.4,
+                  "end": 12.639999,
+                  "confidence": 1,
+                  "punctuated_word": "the"
+                },
+                {
+                  "word": "size",
+                  "start": 12.639999,
+                  "end": 12.96,
+                  "confidence": 1,
+                  "punctuated_word": "size"
+                },
+                {
+                  "word": "of",
+                  "start": 12.96,
+                  "end": 13.12,
+                  "confidence": 1,
+                  "punctuated_word": "of"
+                },
+                {
+                  "word": "continents",
+                  "start": 13.12,
+                  "end": 13.999999,
+                  "confidence": 0.9995117,
+                  "punctuated_word": "continents,"
+                },
+                {
+                  "word": "the",
+                  "start": 14.08,
+                  "end": 14.32,
+                  "confidence": 1,
+                  "punctuated_word": "the"
+                },
+                {
+                  "word": "shape",
+                  "start": 14.32,
+                  "end": 14.639999,
+                  "confidence": 1,
+                  "punctuated_word": "shape"
+                },
+                {
+                  "word": "of",
+                  "start": 14.639999,
+                  "end": 14.799999,
+                  "confidence": 1,
+                  "punctuated_word": "of"
+                },
+                {
+                  "word": "coastlines",
+                  "start": 14.799999,
+                  "end": 15.5199995,
+                  "confidence": 0.9741211,
+                  "punctuated_word": "coastlines,"
+                },
+                {
+                  "word": "or",
+                  "start": 15.975,
+                  "end": 16.215,
+                  "confidence": 1,
+                  "punctuated_word": "or"
+                },
+                {
+                  "word": "the",
+                  "start": 16.215,
+                  "end": 16.535,
+                  "confidence": 1,
+                  "punctuated_word": "the"
+                },
+                {
+                  "word": "distances",
+                  "start": 16.535,
+                  "end": 17.175001,
+                  "confidence": 1,
+                  "punctuated_word": "distances"
+                },
+                {
+                  "word": "between",
+                  "start": 17.175001,
+                  "end": 17.655,
+                  "confidence": 1,
+                  "punctuated_word": "between"
+                },
+                {
+                  "word": "cities",
+                  "start": 17.655,
+                  "end": 18.375,
+                  "confidence": 0.99853516,
+                  "punctuated_word": "cities."
+                },
+                {
+                  "word": "the",
+                  "start": 18.775,
+                  "end": 18.935001,
+                  "confidence": 1,
+                  "punctuated_word": "The"
+                },
+                {
+                  "word": "familiar",
+                  "start": 18.935001,
+                  "end": 19.415,
+                  "confidence": 1,
+                  "punctuated_word": "familiar"
+                },
+                {
+                  "word": "mercator",
+                  "start": 19.415,
+                  "end": 20.055,
+                  "confidence": 0.98413086,
+                  "punctuated_word": "Mercator"
+                },
+                {
+                  "word": "map",
+                  "start": 20.055,
+                  "end": 20.775,
+                  "confidence": 0.9199219,
+                  "punctuated_word": "map,"
+                },
+                {
+                  "word": "originally",
+                  "start": 21.095001,
+                  "end": 21.575,
+                  "confidence": 1,
+                  "punctuated_word": "originally"
+                },
+                {
+                  "word": "designed",
+                  "start": 21.575,
+                  "end": 22.135,
+                  "confidence": 1,
+                  "punctuated_word": "designed"
+                },
+                {
+                  "word": "for",
+                  "start": 22.135,
+                  "end": 22.375,
+                  "confidence": 1,
+                  "punctuated_word": "for"
+                },
+                {
+                  "word": "navigation",
+                  "start": 22.375,
+                  "end": 23.255001,
+                  "confidence": 0.99902344,
+                  "punctuated_word": "navigation,"
+                },
+                {
+                  "word": "preserves",
+                  "start": 23.735,
+                  "end": 24.215,
+                  "confidence": 0.9995117,
+                  "punctuated_word": "preserves"
+                },
+                {
+                  "word": "angles",
+                  "start": 24.215,
+                  "end": 25.015,
+                  "confidence": 1,
+                  "punctuated_word": "angles"
+                },
+                {
+                  "word": "but",
+                  "start": 25.015,
+                  "end": 25.335,
+                  "confidence": 0.81640625,
+                  "punctuated_word": "but"
+                },
+                {
+                  "word": "dramatically",
+                  "start": 25.335,
+                  "end": 26.055,
+                  "confidence": 1,
+                  "punctuated_word": "dramatically"
+                },
+                {
+                  "word": "exaggerates",
+                  "start": 26.055,
+                  "end": 26.855,
+                  "confidence": 1,
+                  "punctuated_word": "exaggerates"
+                },
+                {
+                  "word": "regions",
+                  "start": 26.855,
+                  "end": 27.494999,
+                  "confidence": 1,
+                  "punctuated_word": "regions"
+                },
+                {
+                  "word": "near",
+                  "start": 27.494999,
+                  "end": 27.815,
+                  "confidence": 1,
+                  "punctuated_word": "near"
+                },
+                {
+                  "word": "the",
+                  "start": 27.815,
+                  "end": 27.975,
+                  "confidence": 1,
+                  "punctuated_word": "the"
+                },
+                {
+                  "word": "poles",
+                  "start": 27.975,
+                  "end": 28.375,
+                  "confidence": 0.9951172,
+                  "punctuated_word": "poles."
+                },
+                {
+                  "word": "consequently",
+                  "start": 29.199999,
+                  "end": 30.079998,
+                  "confidence": 1,
+                  "punctuated_word": "Consequently,"
+                },
+                {
+                  "word": "greenland",
+                  "start": 30.24,
+                  "end": 30.8,
+                  "confidence": 0.9995117,
+                  "punctuated_word": "Greenland"
+                },
+                {
+                  "word": "appears",
+                  "start": 30.8,
+                  "end": 31.359999,
+                  "confidence": 1,
+                  "punctuated_word": "appears"
+                },
+                {
+                  "word": "comparable",
+                  "start": 31.359999,
+                  "end": 32.079998,
+                  "confidence": 1,
+                  "punctuated_word": "comparable"
+                },
+                {
+                  "word": "to",
+                  "start": 32.079998,
+                  "end": 32.32,
+                  "confidence": 1,
+                  "punctuated_word": "to"
+                },
+                {
+                  "word": "africa",
+                  "start": 32.32,
+                  "end": 33.12,
+                  "confidence": 0.8786621,
+                  "punctuated_word": "Africa,"
+                },
+                {
+                  "word": "although",
+                  "start": 33.44,
+                  "end": 33.68,
+                  "confidence": 1,
+                  "punctuated_word": "although"
+                },
+                {
+                  "word": "africa",
+                  "start": 33.68,
+                  "end": 34.32,
+                  "confidence": 0.9970703,
+                  "punctuated_word": "Africa"
+                },
+                {
+                  "word": "is",
+                  "start": 34.32,
+                  "end": 34.72,
+                  "confidence": 1,
+                  "punctuated_word": "is"
+                },
+                {
+                  "word": "many",
+                  "start": 34.72,
+                  "end": 35.12,
+                  "confidence": 1,
+                  "punctuated_word": "many"
+                },
+                {
+                  "word": "times",
+                  "start": 35.12,
+                  "end": 35.52,
+                  "confidence": 1,
+                  "punctuated_word": "times"
+                },
+                {
+                  "word": "larger",
+                  "start": 35.52,
+                  "end": 36.239998,
+                  "confidence": 1,
+                  "punctuated_word": "larger."
+                },
+                {
+                  "word": "alternative",
+                  "start": 36.64,
+                  "end": 37.36,
+                  "confidence": 0.99902344,
+                  "punctuated_word": "Alternative"
+                },
+                {
+                  "word": "projections",
+                  "start": 37.36,
+                  "end": 38,
+                  "confidence": 1,
+                  "punctuated_word": "projections"
+                },
+                {
+                  "word": "attempt",
+                  "start": 38,
+                  "end": 38.559998,
+                  "confidence": 0.9980469,
+                  "punctuated_word": "attempt"
+                },
+                {
+                  "word": "to",
+                  "start": 38.559998,
+                  "end": 38.8,
+                  "confidence": 1,
+                  "punctuated_word": "to"
+                },
+                {
+                  "word": "balance",
+                  "start": 38.8,
+                  "end": 39.28,
+                  "confidence": 1,
+                  "punctuated_word": "balance"
+                },
+                {
+                  "word": "these",
+                  "start": 39.28,
+                  "end": 39.68,
+                  "confidence": 1,
+                  "punctuated_word": "these"
+                },
+                {
+                  "word": "compromises",
+                  "start": 39.68,
+                  "end": 40.399998,
+                  "confidence": 0.9637044,
+                  "punctuated_word": "compromises,"
+                },
+                {
+                  "word": "sacrificing",
+                  "start": 40.975,
+                  "end": 41.934998,
+                  "confidence": 1,
+                  "punctuated_word": "sacrificing"
+                },
+                {
+                  "word": "accuracy",
+                  "start": 41.934998,
+                  "end": 42.734997,
+                  "confidence": 1,
+                  "punctuated_word": "accuracy"
+                },
+                {
+                  "word": "in",
+                  "start": 42.734997,
+                  "end": 43.055,
+                  "confidence": 1,
+                  "punctuated_word": "in"
+                },
+                {
+                  "word": "a",
+                  "start": 43.055,
+                  "end": 43.215,
+                  "confidence": 1,
+                  "punctuated_word": "a"
+                },
+                {
+                  "word": "single",
+                  "start": 43.215,
+                  "end": 43.614998,
+                  "confidence": 1,
+                  "punctuated_word": "single"
+                },
+                {
+                  "word": "dimension",
+                  "start": 43.614998,
+                  "end": 44.254997,
+                  "confidence": 1,
+                  "punctuated_word": "dimension"
+                },
+                {
+                  "word": "to",
+                  "start": 44.254997,
+                  "end": 44.574997,
+                  "confidence": 1,
+                  "punctuated_word": "to"
+                },
+                {
+                  "word": "improve",
+                  "start": 44.574997,
+                  "end": 45.055,
+                  "confidence": 1,
+                  "punctuated_word": "improve"
+                },
+                {
+                  "word": "another",
+                  "start": 45.055,
+                  "end": 45.774998,
+                  "confidence": 1,
+                  "punctuated_word": "another."
+                },
+                {
+                  "word": "choosing",
+                  "start": 46.094997,
+                  "end": 46.495,
+                  "confidence": 0.9995117,
+                  "punctuated_word": "Choosing"
+                },
+                {
+                  "word": "a",
+                  "start": 46.495,
+                  "end": 46.655,
+                  "confidence": 1,
+                  "punctuated_word": "a"
+                },
+                {
+                  "word": "map",
+                  "start": 46.655,
+                  "end": 47.295,
+                  "confidence": 0.99316406,
+                  "punctuated_word": "map,"
+                },
+                {
+                  "word": "therefore",
+                  "start": 47.375,
+                  "end": 48.094997,
+                  "confidence": 0.9980469,
+                  "punctuated_word": "therefore,"
+                },
+                {
+                  "word": "is",
+                  "start": 48.094997,
+                  "end": 48.254997,
+                  "confidence": 1,
+                  "punctuated_word": "is"
+                },
+                {
+                  "word": "never",
+                  "start": 48.254997,
+                  "end": 48.734997,
+                  "confidence": 1,
+                  "punctuated_word": "never"
+                },
+                {
+                  "word": "entirely",
+                  "start": 48.734997,
+                  "end": 49.375,
+                  "confidence": 1,
+                  "punctuated_word": "entirely"
+                },
+                {
+                  "word": "neutral",
+                  "start": 49.375,
+                  "end": 50.175,
+                  "confidence": 0.9946289,
+                  "punctuated_word": "neutral."
+                },
+                {
+                  "word": "it",
+                  "start": 50.414997,
+                  "end": 50.574997,
+                  "confidence": 0.99902344,
+                  "punctuated_word": "It"
+                },
+                {
+                  "word": "subtly",
+                  "start": 50.574997,
+                  "end": 50.975,
+                  "confidence": 0.9880371,
+                  "punctuated_word": "subtly"
+                },
+                {
+                  "word": "shapes",
+                  "start": 50.975,
+                  "end": 51.375,
+                  "confidence": 1,
+                  "punctuated_word": "shapes"
+                },
+                {
+                  "word": "how",
+                  "start": 51.375,
+                  "end": 51.695,
+                  "confidence": 1,
+                  "punctuated_word": "how"
+                },
+                {
+                  "word": "we",
+                  "start": 51.695,
+                  "end": 51.934998,
+                  "confidence": 1,
+                  "punctuated_word": "we"
+                },
+                {
+                  "word": "perceive",
+                  "start": 51.934998,
+                  "end": 52.414997,
+                  "confidence": 1,
+                  "punctuated_word": "perceive"
+                },
+                {
+                  "word": "the",
+                  "start": 52.414997,
+                  "end": 52.655,
+                  "confidence": 1,
+                  "punctuated_word": "the"
+                },
+                {
+                  "word": "world's",
+                  "start": 52.655,
+                  "end": 53.135,
+                  "confidence": 1,
+                  "punctuated_word": "world's"
+                },
+                {
+                  "word": "geography",
+                  "start": 53.135,
+                  "end": 53.695,
+                  "confidence": 1,
+                  "punctuated_word": "geography."
+                },
+                {
+                  "word": "thoughtful",
+                  "start": 54.424,
+                  "end": 54.983997,
+                  "confidence": 0.99560547,
+                  "punctuated_word": "Thoughtful"
+                },
+                {
+                  "word": "readers",
+                  "start": 54.983997,
+                  "end": 55.384,
+                  "confidence": 0.9506836,
+                  "punctuated_word": "readers"
+                },
+                {
+                  "word": "should",
+                  "start": 55.384,
+                  "end": 55.704,
+                  "confidence": 1,
+                  "punctuated_word": "should"
+                },
+                {
+                  "word": "ask",
+                  "start": 55.704,
+                  "end": 56.103996,
+                  "confidence": 1,
+                  "punctuated_word": "ask"
+                },
+                {
+                  "word": "not",
+                  "start": 56.103996,
+                  "end": 56.503998,
+                  "confidence": 0.93359375,
+                  "punctuated_word": "not"
+                },
+                {
+                  "word": "only",
+                  "start": 56.503998,
+                  "end": 56.744,
+                  "confidence": 1,
+                  "punctuated_word": "only"
+                },
+                {
+                  "word": "what",
+                  "start": 56.744,
+                  "end": 56.983997,
+                  "confidence": 0.99902344,
+                  "punctuated_word": "what"
+                },
+                {
+                  "word": "a",
+                  "start": 56.983997,
+                  "end": 57.143997,
+                  "confidence": 0.9980469,
+                  "punctuated_word": "a"
+                },
+                {
+                  "word": "map",
+                  "start": 57.143997,
+                  "end": 57.384,
+                  "confidence": 1,
+                  "punctuated_word": "map"
+                },
+                {
+                  "word": "shows",
+                  "start": 57.384,
+                  "end": 58.103996,
+                  "confidence": 0.88256836,
+                  "punctuated_word": "shows,"
+                },
+                {
+                  "word": "but",
+                  "start": 58.264,
+                  "end": 58.423996,
+                  "confidence": 1,
+                  "punctuated_word": "but"
+                },
+                {
+                  "word": "also",
+                  "start": 58.423996,
+                  "end": 58.744,
+                  "confidence": 0.9892578,
+                  "punctuated_word": "also"
+                },
+                {
+                  "word": "what",
+                  "start": 58.744,
+                  "end": 59.064,
+                  "confidence": 0.9951172,
+                  "punctuated_word": "what"
+                },
+                {
+                  "word": "it",
+                  "start": 59.064,
+                  "end": 59.224,
+                  "confidence": 0.9980469,
+                  "punctuated_word": "it"
+                },
+                {
+                  "word": "inevitably",
+                  "start": 59.224,
+                  "end": 59.864,
+                  "confidence": 0.99609375,
+                  "punctuated_word": "inevitably"
+                },
+                {
+                  "word": "leaves",
+                  "start": 59.864,
+                  "end": 60.343998,
+                  "confidence": 1,
+                  "punctuated_word": "leaves"
+                },
+                {
+                  "word": "out",
+                  "start": 60.343998,
+                  "end": 60.584,
+                  "confidence": 0.9951172,
+                  "punctuated_word": "out."
+                }
+              ],
+              "paragraphs": {
+                "transcript": "\nFor centuries, mapmakers have faced an unavoidable problem, representing a curved planet on a flat surface. Every projection distorts something, whether it is the size of continents, the shape of coastlines, or the distances between cities. The familiar Mercator map, originally designed for navigation, preserves angles but dramatically exaggerates regions near the poles. Consequently, Greenland appears comparable to Africa, although Africa is many times larger. Alternative projections attempt to balance these compromises, sacrificing accuracy in a single dimension to improve another.\n\nChoosing a map, therefore, is never entirely neutral. It subtly shapes how we perceive the world's geography. Thoughtful readers should ask not only what a map shows, but also what it inevitably leaves out.",
+                "paragraphs": [
+                  {
+                    "sentences": [
+                      {
+                        "text": "For centuries, mapmakers have faced an unavoidable problem, representing a curved planet on a flat surface.",
+                        "start": 0.16,
+                        "end": 8.959999
+                      },
+                      {
+                        "text": "Every projection distorts something, whether it is the size of continents, the shape of coastlines, or the distances between cities.",
+                        "start": 9.44,
+                        "end": 18.375
+                      },
+                      {
+                        "text": "The familiar Mercator map, originally designed for navigation, preserves angles but dramatically exaggerates regions near the poles.",
+                        "start": 18.775,
+                        "end": 28.375
+                      },
+                      {
+                        "text": "Consequently, Greenland appears comparable to Africa, although Africa is many times larger.",
+                        "start": 29.199999,
+                        "end": 36.239998
+                      },
+                      {
+                        "text": "Alternative projections attempt to balance these compromises, sacrificing accuracy in a single dimension to improve another.",
+                        "start": 36.64,
+                        "end": 45.774998
+                      }
+                    ],
+                    "num_words": 81,
+                    "start": 0.16,
+                    "end": 45.774998
+                  },
+                  {
+                    "sentences": [
+                      {
+                        "text": "Choosing a map, therefore, is never entirely neutral.",
+                        "start": 46.094997,
+                        "end": 50.175
+                      },
+                      {
+                        "text": "It subtly shapes how we perceive the world's geography.",
+                        "start": 50.414997,
+                        "end": 53.695
+                      },
+                      {
+                        "text": "Thoughtful readers should ask not only what a map shows, but also what it inevitably leaves out.",
+                        "start": 54.424,
+                        "end": 60.584
+                      }
+                    ],
+                    "num_words": 34,
+                    "start": 46.094997,
+                    "end": 60.584
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "azure": [
+    {
+      "startSec": 0,
+      "endSec": 18.575,
+      "referenceText": "For centuries, mapmakers have faced an unavoidable problem: representing a curved planet on a flat surface. Every projection distorts something, whether it is the size of continents, the shape of coastlines, or the distances between cities.",
+      "response": {
+        "RecognitionStatus": "Success",
+        "Offset": 1600000,
+        "Duration": 181800000,
+        "DisplayText": "For centuries, mapmakers have faced an unavoidable problem representing A curved planet on a flat surface. Every projection distorts something, whether it is the size of continents, the shape of coastlines or the distances between cities.",
+        "SNR": 28.3955,
+        "NBest": [
+          {
+            "Confidence": 0.99008006,
+            "Lexical": "for centuries mapmakers have faced an unavoidable problem representing a curved planet on a flat surface every projection distorts something whether it is the size of continents the shape of coastlines or the distances between cities",
+            "ITN": "for centuries mapmakers have faced an unavoidable problem representing A curved planet on a flat surface every projection distorts something whether it is the size of continents the shape of coastlines or the distances between cities",
+            "MaskedITN": "for centuries mapmakers have faced an unavoidable problem representing a curved planet on a flat surface every projection distorts something whether it is the size of continents the shape of coastlines or the distances between cities",
+            "Display": "For centuries, mapmakers have faced an unavoidable problem representing A curved planet on a flat surface. Every projection distorts something, whether it is the size of continents, the shape of coastlines or the distances between cities.",
+            "AccuracyScore": 97,
+            "FluencyScore": 96,
+            "ProsodyScore": 89.8,
+            "CompletenessScore": 100,
+            "PronScore": 94.5,
+            "Words": [
+              {
+                "Word": "for",
+                "Offset": 1600000,
+                "Duration": 2600000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "centuries",
+                "Offset": 4300000,
+                "Duration": 8100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "mapmakers",
+                "Offset": 13700000,
+                "Duration": 10500000,
+                "Confidence": 0,
+                "AccuracyScore": 91,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.43398395
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 1200000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "have",
+                "Offset": 24300000,
+                "Duration": 2700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "faced",
+                "Offset": 27100000,
+                "Duration": 4900000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "an",
+                "Offset": 32100000,
+                "Duration": 2100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "unavoidable",
+                "Offset": 34500000,
+                "Duration": 8600000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.07233069
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0.96383464
+                      },
+                      "BreakLength": 200000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "problem",
+                "Offset": 43200000,
+                "Duration": 7000000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "representing",
+                "Offset": 51500000,
+                "Duration": 10500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.43398395
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 1200000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "a",
+                "Offset": 62100000,
+                "Duration": 900000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "curved",
+                "Offset": 63100000,
+                "Duration": 5100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "planet",
+                "Offset": 68300000,
+                "Duration": 5100000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "on",
+                "Offset": 73500000,
+                "Duration": 2100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "a",
+                "Offset": 75700000,
+                "Duration": 1100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "flat",
+                "Offset": 76900000,
+                "Duration": 5100000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "surface",
+                "Offset": 82100000,
+                "Duration": 8100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "every",
+                "Offset": 93300000,
+                "Duration": 4500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 1.0849599
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 3000000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "projection",
+                "Offset": 97900000,
+                "Duration": 6300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "distorts",
+                "Offset": 104300000,
+                "Duration": 5400000,
+                "Confidence": 0,
+                "AccuracyScore": 91,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "something",
+                "Offset": 109800000,
+                "Duration": 7200000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "whether",
+                "Offset": 117400000,
+                "Duration": 4100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.10849602
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0.94575197
+                      },
+                      "BreakLength": 300000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "it",
+                "Offset": 121600000,
+                "Duration": 900000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "is",
+                "Offset": 122600000,
+                "Duration": 1200000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "the",
+                "Offset": 123900000,
+                "Duration": 1500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "size",
+                "Offset": 125500000,
+                "Duration": 4100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "of",
+                "Offset": 129700000,
+                "Duration": 900000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "continents",
+                "Offset": 130700000,
+                "Duration": 7700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "the",
+                "Offset": 139700000,
+                "Duration": 2700000,
+                "Confidence": 0,
+                "AccuracyScore": 88,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.43398395
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 1200000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "shape",
+                "Offset": 142500000,
+                "Duration": 3700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "of",
+                "Offset": 146300000,
+                "Duration": 1300000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "coastlines",
+                "Offset": 147700000,
+                "Duration": 9300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "or",
+                "Offset": 157700000,
+                "Duration": 5300000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.21699199
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 600000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "the",
+                "Offset": 163100000,
+                "Duration": 1300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "distances",
+                "Offset": 164500000,
+                "Duration": 7500000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "between",
+                "Offset": 172100000,
+                "Duration": 4600000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "cities",
+                "Offset": 176800000,
+                "Duration": 6600000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.616533e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.69237036
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "startSec": 18.575,
+      "endSec": 36.439999,
+      "referenceText": "The familiar Mercator map, originally designed for navigation, preserves angles but dramatically exaggerates regions near the poles. Consequently, Greenland appears comparable to Africa, although Africa is many times larger.",
+      "response": {
+        "RecognitionStatus": "Success",
+        "Offset": 1300000,
+        "Duration": 175400000,
+        "DisplayText": "The familiar Mercator map, originally designed for navigation, preserves angles but dramatically exaggerates regions near the poles. Consequently, Greenland appears comparable to Africa, although Africa is many times larger.",
+        "SNR": 28.232336,
+        "NBest": [
+          {
+            "Confidence": 0.9921043,
+            "Lexical": "the familiar mercator map originally designed for navigation preserves angles but dramatically exaggerates regions near the poles consequently greenland appears comparable to africa although africa is many times larger",
+            "ITN": "the familiar mercator map originally designed for navigation preserves angles but dramatically exaggerates regions near the poles consequently greenland appears comparable to africa although africa is many times larger",
+            "MaskedITN": "the familiar mercator map originally designed for navigation preserves angles but dramatically exaggerates regions near the poles consequently greenland appears comparable to africa although africa is many times larger",
+            "Display": "The familiar Mercator map, originally designed for navigation, preserves angles but dramatically exaggerates regions near the poles. Consequently, Greenland appears comparable to Africa, although Africa is many times larger.",
+            "AccuracyScore": 97,
+            "FluencyScore": 95,
+            "ProsodyScore": 89.7,
+            "CompletenessScore": 100,
+            "PronScore": 94.3,
+            "Words": [
+              {
+                "Word": "the",
+                "Offset": 1300000,
+                "Duration": 2000000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "familiar",
+                "Offset": 3400000,
+                "Duration": 6100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "mercator",
+                "Offset": 9600000,
+                "Duration": 5300000,
+                "Confidence": 0,
+                "AccuracyScore": 85,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "map",
+                "Offset": 15000000,
+                "Duration": 5000000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "originally",
+                "Offset": 21400000,
+                "Duration": 8700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.5072029
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 1300000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "designed",
+                "Offset": 30200000,
+                "Duration": 5700000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "for",
+                "Offset": 36000000,
+                "Duration": 1300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "navigation",
+                "Offset": 37400000,
+                "Duration": 10100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "preserves",
+                "Offset": 50400000,
+                "Duration": 6300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 1.092437
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 2800000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "angles",
+                "Offset": 56800000,
+                "Duration": 6500000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "but",
+                "Offset": 64000000,
+                "Duration": 3500000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.23409367
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 600000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "dramatically",
+                "Offset": 67600000,
+                "Duration": 6900000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "exaggerates",
+                "Offset": 74600000,
+                "Duration": 8900000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "regions",
+                "Offset": 83600000,
+                "Duration": 6100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "near",
+                "Offset": 89800000,
+                "Duration": 2600000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "the",
+                "Offset": 92500000,
+                "Duration": 1200000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "poles",
+                "Offset": 93800000,
+                "Duration": 7100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "consequently",
+                "Offset": 104200000,
+                "Duration": 11400000,
+                "Confidence": 0,
+                "AccuracyScore": 91,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 1.2484994
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 3200000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "greenland",
+                "Offset": 115900000,
+                "Duration": 6400000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.07803125
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0.96098435
+                      },
+                      "BreakLength": 200000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "appears",
+                "Offset": 122400000,
+                "Duration": 5700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "comparable",
+                "Offset": 128200000,
+                "Duration": 7300000,
+                "Confidence": 0,
+                "AccuracyScore": 91,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "to",
+                "Offset": 135600000,
+                "Duration": 1700000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "africa",
+                "Offset": 137400000,
+                "Duration": 6900000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "although",
+                "Offset": 145200000,
+                "Duration": 5900000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.31212488
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 800000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "africa",
+                "Offset": 151200000,
+                "Duration": 6900000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "is",
+                "Offset": 158200000,
+                "Duration": 2700000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "many",
+                "Offset": 161000000,
+                "Duration": 4500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "times",
+                "Offset": 165600000,
+                "Duration": 4300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "larger",
+                "Offset": 170000000,
+                "Duration": 6700000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9015607e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.56496274
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "startSec": 36.439999,
+      "endSec": 61.0390625,
+      "referenceText": "Alternative projections attempt to balance these compromises, sacrificing accuracy in a single dimension to improve another. Choosing a map, therefore, is never entirely neutral; it subtly shapes how we perceive the world's geography. Thoughtful readers should ask not only what a map shows, but also what it inevitably leaves out.",
+      "response": {
+        "RecognitionStatus": "Success",
+        "Offset": 1500000,
+        "Duration": 241700000,
+        "DisplayText": "Alternative projections attempt to balance these compromises, sacrificing accuracy in a single dimension to improve another. Choosing a map, therefore, is never entirely neutral. It subtly shapes how we perceive the world's geography. Thoughtful readers should ask not only what a map shows, but also what it inevitably leaves out.",
+        "SNR": 30.20889,
+        "NBest": [
+          {
+            "Confidence": 0.9907087,
+            "Lexical": "alternative projections attempt to balance these compromises sacrificing accuracy in a single dimension to improve another choosing a map therefore is never entirely neutral it subtly shapes how we perceive the world's geography thoughtful readers should ask not only what a map shows but also what it inevitably leaves out",
+            "ITN": "alternative projections attempt to balance these compromises sacrificing accuracy in a single dimension to improve another choosing a map therefore is never entirely neutral it subtly shapes how we perceive the world's geography thoughtful readers should ask not only what a map shows but also what it inevitably leaves out",
+            "MaskedITN": "alternative projections attempt to balance these compromises sacrificing accuracy in a single dimension to improve another choosing a map therefore is never entirely neutral it subtly shapes how we perceive the world's geography thoughtful readers should ask not only what a map shows but also what it inevitably leaves out",
+            "Display": "Alternative projections attempt to balance these compromises, sacrificing accuracy in a single dimension to improve another. Choosing a map, therefore, is never entirely neutral. It subtly shapes how we perceive the world's geography. Thoughtful readers should ask not only what a map shows, but also what it inevitably leaves out.",
+            "AccuracyScore": 97,
+            "FluencyScore": 96,
+            "ProsodyScore": 89.7,
+            "CompletenessScore": 98,
+            "PronScore": 94.1,
+            "Words": [
+              {
+                "Word": "alternative",
+                "Offset": 1500000,
+                "Duration": 7300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "projections",
+                "Offset": 8900000,
+                "Duration": 7300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "attempt",
+                "Offset": 16300000,
+                "Duration": 5500000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "to",
+                "Offset": 21900000,
+                "Duration": 1100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "balance",
+                "Offset": 23100000,
+                "Duration": 5800000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "these",
+                "Offset": 29000000,
+                "Duration": 2600000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "compromises",
+                "Offset": 31700000,
+                "Duration": 10300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "sacrificing",
+                "Offset": 42700000,
+                "Duration": 12600000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.23463692
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 600000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "accuracy",
+                "Offset": 55400000,
+                "Duration": 7600000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "in",
+                "Offset": 63100000,
+                "Duration": 2300000,
+                "Confidence": 0,
+                "AccuracyScore": 88,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "a",
+                "Offset": 65500000,
+                "Duration": 1100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "single",
+                "Offset": 66700000,
+                "Duration": 4900000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "dimension",
+                "Offset": 71700000,
+                "Duration": 6900000,
+                "Confidence": 0,
+                "AccuracyScore": 57,
+                "ErrorType": "Mispronunciation",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "to",
+                "Offset": 78700000,
+                "Duration": 1900000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "improve",
+                "Offset": 80700000,
+                "Duration": 5700000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "another",
+                "Offset": 86500000,
+                "Duration": 6500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "choosing",
+                "Offset": 95900000,
+                "Duration": 5100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 1.0949721
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 2800000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "a",
+                "Offset": 101100000,
+                "Duration": 500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "map",
+                "Offset": 101700000,
+                "Duration": 6200000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "therefore",
+                "Offset": 108200000,
+                "Duration": 7100000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.07821233
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0.9608938
+                      },
+                      "BreakLength": 200000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "is",
+                "Offset": 115700000,
+                "Duration": 2700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.117318474
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0.94134074
+                      },
+                      "BreakLength": 300000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "never",
+                "Offset": 118500000,
+                "Duration": 4200000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "entirely",
+                "Offset": 122800000,
+                "Duration": 6800000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "neutral",
+                "Offset": 129700000,
+                "Duration": 6500000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "it",
+                "Offset": 137700000,
+                "Duration": 3500000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.54748607
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 1400000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "subtly",
+                "Offset": 141300000,
+                "Duration": 3900000,
+                "Confidence": 0,
+                "AccuracyScore": 85,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "shapes",
+                "Offset": 145300000,
+                "Duration": 4900000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "how",
+                "Offset": 150300000,
+                "Duration": 1700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "we",
+                "Offset": 152100000,
+                "Duration": 1700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "perceive",
+                "Offset": 153900000,
+                "Duration": 6500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "the",
+                "Offset": 160500000,
+                "Duration": 1500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "world's",
+                "Offset": 162100000,
+                "Duration": 4700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "geography",
+                "Offset": 166900000,
+                "Duration": 9500000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "thoughtful",
+                "Offset": 179300000,
+                "Duration": 6300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 1.0949721
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 2800000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "readers",
+                "Offset": 185700000,
+                "Duration": 4000000,
+                "Confidence": 0,
+                "AccuracyScore": 94,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "should",
+                "Offset": 189800000,
+                "Duration": 2400000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "ask",
+                "Offset": 192300000,
+                "Duration": 4300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "not",
+                "Offset": 196700000,
+                "Duration": 3300000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "only",
+                "Offset": 200300000,
+                "Duration": 3900000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.07821233
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0.9608938
+                      },
+                      "BreakLength": 200000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "what",
+                "Offset": 204300000,
+                "Duration": 1500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "a",
+                "Offset": 205900000,
+                "Duration": 700000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "map",
+                "Offset": 206700000,
+                "Duration": 2900000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "shows",
+                "Offset": 209700000,
+                "Duration": 5100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "but",
+                "Offset": 215700000,
+                "Duration": 4500000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 0.3128492
+                      },
+                      "MissingBreak": {
+                        "Confidence": 0
+                      },
+                      "BreakLength": 800000
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "also",
+                "Offset": 220300000,
+                "Duration": 4300000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "what",
+                "Offset": 224700000,
+                "Duration": 1500000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "it",
+                "Offset": 226300000,
+                "Duration": 1200000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "inevitably",
+                "Offset": 227600000,
+                "Duration": 7600000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "leaves",
+                "Offset": 235300000,
+                "Duration": 3700000,
+                "Confidence": 0,
+                "AccuracyScore": 100,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "Word": "out",
+                "Offset": 239100000,
+                "Duration": 4100000,
+                "Confidence": 0,
+                "AccuracyScore": 97,
+                "ErrorType": "None",
+                "Feedback": {
+                  "Prosody": {
+                    "Break": {
+                      "ErrorTypes": ["None"],
+                      "UnexpectedBreak": {
+                        "Confidence": 3.9106144e-8
+                      },
+                      "MissingBreak": {
+                        "Confidence": 1
+                      },
+                      "BreakLength": 0
+                    },
+                    "Intonation": {
+                      "ErrorTypes": [],
+                      "Monotone": {
+                        "Confidence": 0,
+                        "WordPitchSlopeConfidence": 0,
+                        "SyllablePitchDeltaConfidence": 0.5448496
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
